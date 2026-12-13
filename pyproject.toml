@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semverq"
+version = "1.0.0"
+description = "Parse, compare, sort, bump, and range-check Semantic Versions (SemVer 2.0.0)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ujjwal Bhatia" }]
+dependencies = []
+
+[project.scripts]
+semverq = "semverq.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["semverq*"]
